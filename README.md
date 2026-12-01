@@ -4,7 +4,7 @@ Comparing on-policy (**SARSA**) and off-policy (**Q-Learning**) tabular reinforc
 
 ## Progress
 - [x] **SARSA** (`notebooks/01_sarsa.ipynb`) — learns the safe top-row path (reward: `-17`, episode length: `17`)
-- [ ] **Q-Learning** (`notebooks/02_q_learning.ipynb`) — *in progress*
+- [x] **Q-Learning** (`notebooks/02_q_learning.ipynb`) — learns the optimal cliff-edge path (reward: `-13`, episode length: `13`)
 - [ ] **Comparison** (`notebooks/03_comparison.ipynb`) — reward curves & learned policies side-by-side
 
 ## Setup
